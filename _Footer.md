@@ -1,0 +1,1 @@
+Repositorio creado por Joan Amengual y Juan Gabriel Gomila. Todos los derechos reservados para [frogames](https://frogames.es/rutas-de-aprendizaje).
